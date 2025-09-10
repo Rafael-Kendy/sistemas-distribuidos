@@ -30,7 +30,7 @@ public class Lab1 {
                     if (line.equals("%"))
                         lineCount++;
                         line = br.readLine();
-                    }// fim while
+                    }
                     System.out.println("Quantidade de fortunas encontradas:");
                     System.out.println(lineCount);
                     
