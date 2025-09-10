@@ -106,9 +106,7 @@ public class Lab1 {
                 System.out.println("Erro ao salvar arquivo: "+e.getMessage());
             }
             scanner.close();
-            
-            
-	}
+		}
     }//FileReader
 
 	public void iniciar() {
